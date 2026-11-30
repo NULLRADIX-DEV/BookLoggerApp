@@ -89,7 +89,7 @@
 
     <ItemGroup>
         <PackageReference Include="Blazor-ApexCharts" Version="6.1.0" />
-        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.7" Condition="'$(Configuration)' == 'Debug'">
+        <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="10.0.15" Condition="'$(Configuration)' == 'Debug'">
           <PrivateAssets>all</PrivateAssets>
         </PackageReference>
         <PackageReference Include="Microsoft.Extensions.Http" Version="10.0.9" />
@@ -100,7 +100,7 @@
         <PackageReference Include="Plugin.InAppBilling" Version="10.0.0" />
         <!-- Override transitive 2.1.11 (CVE-2025-6965) with patched 3.0.4; pulls lib.e_sqlite3(.android) 3.0.4.
              Must stay >= the version BookLoggerApp.Infrastructure references, otherwise NU1605 (downgrade) fails the build. -->
-        <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.4" />
+        <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
         <PackageReference Include="Plugin.LocalNotification" Version="14.1.1" />
         <PackageReference Include="System.Security.Cryptography.Xml" Version="10.0.9" />
         <PackageReference Include="Xamarin.Google.Android.Play.App.Update" Version="2.1.0.18" Condition="$(TargetFramework.Contains('-android'))" />
