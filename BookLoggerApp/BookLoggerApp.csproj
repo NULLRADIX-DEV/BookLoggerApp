@@ -94,10 +94,10 @@
         </PackageReference>
         <PackageReference Include="Microsoft.Extensions.Http" Version="11.0.1" />
         <PackageReference Include="Microsoft.Extensions.Logging.Configuration" Version="11.0.1" />
-        <PackageReference Include="Microsoft.Maui.Controls" Version="11.0.20" />
+        <PackageReference Include="Microsoft.Maui.Controls" Version="10.0.130" />
         <PackageReference Include="Microsoft.AspNetCore.Components.WebView.Maui" Version="10.0.130" />
         <PackageReference Include="Microsoft.Extensions.Logging.Debug" Version="11.0.1" />
-        <PackageReference Include="Plugin.InAppBilling" Version="11.0.1" />
+        <PackageReference Include="Plugin.InAppBilling" Version="10.0.0" />
         <!-- Override transitive 2.1.11 (CVE-2025-6965) with patched 3.0.4; pulls lib.e_sqlite3(.android) 3.0.4.
              Must stay >= the version BookLoggerApp.Infrastructure references, otherwise NU1605 (downgrade) fails the build. -->
         <PackageReference Include="SQLitePCLRaw.bundle_e_sqlite3" Version="3.0.5" />
